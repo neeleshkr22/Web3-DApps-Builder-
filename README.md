@@ -1,6 +1,6 @@
-![image](https://user-images.githubusercontent.com/3408362/230732083-1c98e451-08af-41c2-b522-126370e8c6a5.png)
 
-# ⚡ TurboETH - Web3 App Starter Kit
+
+# ⚡ TurboETH - Web3 App Builder
 
 ![CI](https://github.com/turbo-eth/template-web3-app/actions/workflows/ci.yml/badge.svg)
 ![TS](https://badgen.net/badge/-/TypeScript?icon=typescript&label&labelColor=blue&color=555555)
@@ -124,12 +124,6 @@ Common types according to [commitlint-config-conventional (based on the Angular 
 - style
 - test
 
-# Acknowledgements
 
-Original template was forked from https://github.com/wslyvh/nexth
 
-Thank you @wslyvh 🙏
 
-<hr/>
-
-Copyright 2023 [Kames Geraghty](https://twitter.com/KamesGeraghty)
